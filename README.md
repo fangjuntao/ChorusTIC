@@ -90,4 +90,4 @@ python -u scripts/evaluate_chorustic_ucr_uea.py \
 
 ## Benchmark Results
 
-ChorusTIC is evaluated in the [TSC-FM time series classification benchmark](https://tsc-fm.dmirlab.com/). See its [model configurations and benchmark results](https://tsc-fm.dmirlab.com/methods/chorustic), compare it on the [time series classification leaderboard](https://tsc-fm.dmirlab.com/leaderboard), and consult the [Standard and few-shot evaluation protocol](https://tsc-fm.dmirlab.com/evaluation).
+ChorusTIC is evaluated in the [TSC-FM time series classification benchmark](https://tsc-fm.github.io/). See its [model configurations and benchmark results](https://tsc-fm.github.io/methods/chorustic/), compare it on the [time series classification leaderboard](https://tsc-fm.github.io/leaderboard/), and consult the [Standard and few-shot evaluation protocol](https://tsc-fm.github.io/evaluation/).
